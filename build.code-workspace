@@ -1,0 +1,40 @@
+{
+	"folders": [
+		{
+			"path": "flutter_application_1/build"
+		},
+		{
+			"path": "flutter_application_1/flutter_application_1"
+		},
+		{
+			"path": "flutter_application_1/windows"
+		},
+		{
+			"path": "flutter_application_1/ios"
+		},
+		{
+			"path": "flutter_application_1/lib"
+		},
+		{
+			"path": "flutter_application_1/linux"
+		},
+		{
+			"path": "flutter_application_1/macos"
+		},
+		{
+			"path": "flutter_application_1/test"
+		},
+		{
+			"path": "flutter_application_1/web"
+		},
+		{
+			"path": "flutter_application_1/.dart_tool"
+		},
+		{
+			"path": "flutter_application_1/.idea"
+		},
+		{
+			"path": "flutter_application_1/android"
+		}
+	]
+}
